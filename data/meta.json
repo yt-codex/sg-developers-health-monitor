@@ -1,20 +1,21 @@
 {
-  "last_updated_sgt": "2026-12-08T07:29:19.306+08:00",
-  "status": "success",
+  "last_updated_sgt": "2026-12-08T17:02:20.224+08:00",
+  "status": "partial_success",
   "counts": {
     "existing_total": 1108,
     "new_items": 0,
-    "rejected_items": 347,
+    "rejected_items": 220,
     "total_all": 1108,
-    "latest_90d": 295
+    "latest_90d": 291
   },
   "feeds": [
     {
       "source": "google_news",
       "query": "(\"Singapore\" AND (developer OR \"property developer\" OR residential OR condo) AND (GLS OR \"land bid\" OR tender OR \"new launch\" OR preview OR \"preview weekend\" OR presales OR \"take-up\" OR \"launch weekend\" OR \"units sold\" OR psf)) (site:straitstimes.com OR site:businesstimes.com.sg OR site:channelnewsasia.com OR site:todayonline.com OR site:theedgesingapore.com OR site:edgeprop.sg)",
       "window_days": 7,
-      "status": "ok",
-      "items_fetched": 100
+      "status": "error",
+      "error": "HTTP 429",
+      "items_fetched": 0
     },
     {
       "source": "google_news",
@@ -35,42 +36,44 @@
       "query": "\"en bloc\" Singapore developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:theedgesingapore.com OR site:edgeprop.sg)",
       "window_days": 7,
       "status": "ok",
-      "items_fetched": 100
+      "items_fetched": 94
     },
     {
       "source": "google_news",
       "query": "(\"City Developments\" OR CDL) Singapore property developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:channelnewsasia.com)",
       "window_days": 7,
       "status": "ok",
-      "items_fetched": 25
+      "items_fetched": 22
     },
     {
       "source": "google_news",
       "query": "UOL Singapore developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:channelnewsasia.com)",
       "window_days": 7,
-      "status": "ok",
-      "items_fetched": 1
+      "status": "error",
+      "error": "HTTP 429",
+      "items_fetched": 0
     },
     {
       "source": "google_news",
       "query": "GuocoLand Singapore developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:theedgesingapore.com OR site:edgeprop.sg)",
       "window_days": 7,
       "status": "ok",
-      "items_fetched": 6
+      "items_fetched": 5
     },
     {
       "source": "google_news",
       "query": "CapitaLand Development Singapore developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:channelnewsasia.com)",
       "window_days": 7,
       "status": "ok",
-      "items_fetched": 21
+      "items_fetched": 22
     },
     {
       "source": "google_news",
       "query": "Frasers Property Singapore developer (site:straitstimes.com OR site:businesstimes.com.sg OR site:channelnewsasia.com)",
       "window_days": 7,
-      "status": "ok",
-      "items_fetched": 26
+      "status": "error",
+      "error": "HTTP 429",
+      "items_fetched": 0
     },
     {
       "source": "google_news",
@@ -91,7 +94,7 @@
       "query": "(\"Hoi Hup\" OR \"Sunway MCL\" OR \"MCL Land\") Singapore property (site:edgeprop.sg OR site:businesstimes.com.sg OR site:theedgesingapore.com)",
       "window_days": 7,
       "status": "ok",
-      "items_fetched": 19
+      "items_fetched": 11
     }
   ]
 }
