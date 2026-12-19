@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "status": "OK",
-  "last_run_time": "2026-12-19T07:10:44Z",
+  "last_run_time": "2026-12-19T09:36:24Z",
   "duration_seconds": null,
   "freshness": {
     "max_date": "2026-12-19T07:10:04.462Z",
-    "lag_seconds": 37.0,
+    "lag_seconds": 8778.0,
     "stale": false
   },
   "row_counts": {
@@ -113,26 +113,26 @@
     {
       "name": "freshness.news",
       "status": "OK",
-      "detail": "news lag=14619s",
-      "metric": 14619
+      "detail": "news lag=23360s",
+      "metric": 23360
     },
     {
       "name": "freshness.macro",
       "status": "OK",
-      "detail": "macro lag=37s",
-      "metric": 37
+      "detail": "macro lag=8778s",
+      "metric": 8778
     },
     {
       "name": "freshness.ratios",
       "status": "OK",
-      "detail": "ratios lag=4889s",
-      "metric": 4889
+      "detail": "ratios lag=13630s",
+      "metric": 13630
     },
     {
       "name": "freshness.overall",
       "status": "OK",
-      "detail": "lag=37s",
-      "metric": 37
+      "detail": "lag=8778s",
+      "metric": 8778
     },
     {
       "name": "developer.diagnostics",
@@ -145,31 +145,31 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50458284865"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50471547982"
     },
     {
       "label": "input:data_meta.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/meta.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/meta.json"
     },
     {
       "label": "input:data_news_all.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/news_all.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/news_all.json"
     },
     {
       "label": "input:data_news_latest_90d.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/news_latest_90d.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/news_latest_90d.json"
     },
     {
       "label": "input:data_macro_indicators.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/macro_indicators.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/macro_indicators.json"
     },
     {
       "label": "input:data_processed_developer_ratios_history.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/processed/developer_ratios_history.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/processed/developer_ratios_history.json"
     },
     {
       "label": "input:data_processed_developer_health_diagnostics.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/0739caf7e2d34b452870e23aa49c31ba0d19f51a/data/processed/developer_health_diagnostics.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/781520ea0a4182595dc281e670abde7f5d1ba7f2/data/processed/developer_health_diagnostics.json"
     },
     {
       "label": "workflow:update_dashboard_data",
@@ -186,18 +186,18 @@
   ],
   "meta": {
     "repo": "yt-codex/sg-developers-health-monitor",
-    "run_id": "50458284865",
-    "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50458284865",
+    "run_id": "50471547982",
+    "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50471547982",
     "workflow": "Ops probe aggregator",
     "job": "emit-probe",
-    "sha": "0739caf7e2d34b452870e23aa49c31ba0d19f51a",
-    "generated_at_utc": "2026-12-19T07:10:41.908Z",
+    "sha": "781520ea0a4182595dc281e670abde7f5d1ba7f2",
+    "generated_at_utc": "2026-12-19T09:36:22.812Z",
     "workflow_conclusions": {
       "Update dashboard data": {
         "conclusion": "success",
         "status": "completed",
         "completed_at": "2026-12-19T05:48:50Z",
-        "age_seconds": 4911,
+        "age_seconds": 13652,
         "stale": false,
         "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50450851463"
       },
@@ -205,7 +205,7 @@
         "conclusion": "success",
         "status": "completed",
         "completed_at": "2026-12-19T07:09:29Z",
-        "age_seconds": 72,
+        "age_seconds": 8813,
         "stale": false,
         "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50458209427"
       },
@@ -213,7 +213,7 @@
         "conclusion": "success",
         "status": "completed",
         "completed_at": "2026-12-19T03:05:00Z",
-        "age_seconds": 14741,
+        "age_seconds": 23482,
         "stale": false,
         "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50435430762"
       }
@@ -230,15 +230,15 @@
     "freshness_sources": {
       "news": {
         "date": "2026-12-19T03:07:02.610Z",
-        "lag_seconds": 14619
+        "lag_seconds": 23360
       },
       "macro": {
         "date": "2026-12-19T07:10:04.462Z",
-        "lag_seconds": 37
+        "lag_seconds": 8778
       },
       "ratios": {
         "date": "2026-12-19T05:49:12.142Z",
-        "lag_seconds": 4889
+        "lag_seconds": 13630
       }
     }
   }
