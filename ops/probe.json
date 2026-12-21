@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "status": "OK",
-  "last_run_time": "2026-12-21T03:09:09Z",
+  "last_run_time": "2026-12-21T06:37:34Z",
   "duration_seconds": null,
   "freshness": {
-    "max_date": "2026-12-21T03:08:05.184Z",
-    "lag_seconds": 62.0,
+    "max_date": "2026-12-21T06:37:10.111Z",
+    "lag_seconds": 22.0,
     "stale": false
   },
   "row_counts": {
@@ -113,26 +113,26 @@
     {
       "name": "freshness.news",
       "status": "OK",
-      "detail": "news lag=62s",
-      "metric": 62
+      "detail": "news lag=12567s",
+      "metric": 12567
     },
     {
       "name": "freshness.macro",
       "status": "OK",
-      "detail": "macro lag=71411s",
-      "metric": 71411
+      "detail": "macro lag=83916s",
+      "metric": 83916
     },
     {
       "name": "freshness.ratios",
       "status": "OK",
-      "detail": "ratios lag=76963s",
-      "metric": 76963
+      "detail": "ratios lag=22s",
+      "metric": 22
     },
     {
       "name": "freshness.overall",
       "status": "OK",
-      "detail": "lag=62s",
-      "metric": 62
+      "detail": "lag=22s",
+      "metric": 22
     },
     {
       "name": "developer.diagnostics",
@@ -145,35 +145,35 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50719075299"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50744384044"
     },
     {
       "label": "input:data_meta.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/meta.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/meta.json"
     },
     {
       "label": "input:data_news_all.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/news_all.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/news_all.json"
     },
     {
       "label": "input:data_news_latest_90d.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/news_latest_90d.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/news_latest_90d.json"
     },
     {
       "label": "input:data_macro_indicators.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/macro_indicators.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/macro_indicators.json"
     },
     {
       "label": "input:data_processed_developer_ratios_history.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/processed/developer_ratios_history.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/processed/developer_ratios_history.json"
     },
     {
       "label": "input:data_processed_developer_health_diagnostics.json",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/76c60eb987971d0b178151bc6a0bd02ab564ab5a/data/processed/developer_health_diagnostics.json"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/f3e40d4658a76199e7a0ab7f0d66e7065bf7451b/data/processed/developer_health_diagnostics.json"
     },
     {
       "label": "workflow:update_dashboard_data",
-      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50587593961"
+      "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50744325340"
     },
     {
       "label": "workflow:update_macro_indicators",
@@ -186,26 +186,26 @@
   ],
   "meta": {
     "repo": "yt-codex/sg-developers-health-monitor",
-    "run_id": "50719075299",
-    "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50719075299",
+    "run_id": "50744384044",
+    "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50744384044",
     "workflow": "Ops probe aggregator",
     "job": "emit-probe",
-    "sha": "76c60eb987971d0b178151bc6a0bd02ab564ab5a",
-    "generated_at_utc": "2026-12-21T03:09:07.972Z",
+    "sha": "f3e40d4658a76199e7a0ab7f0d66e7065bf7451b",
+    "generated_at_utc": "2026-12-21T06:37:32.927Z",
     "workflow_conclusions": {
       "Update dashboard data": {
         "conclusion": "success",
         "status": "completed",
-        "completed_at": "2026-12-20T05:46:04Z",
-        "age_seconds": 76983,
+        "completed_at": "2026-12-21T06:36:49Z",
+        "age_seconds": 43,
         "stale": false,
-        "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50587593961"
+        "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50744325340"
       },
       "Update macro indicators": {
         "conclusion": "success",
         "status": "completed",
         "completed_at": "2026-12-20T07:18:32Z",
-        "age_seconds": 71435,
+        "age_seconds": 83940,
         "stale": false,
         "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50595680831"
       },
@@ -213,7 +213,7 @@
         "conclusion": "success",
         "status": "completed",
         "completed_at": "2026-12-21T03:06:43Z",
-        "age_seconds": 144,
+        "age_seconds": 12649,
         "stale": false,
         "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/50718822727"
       }
@@ -230,15 +230,15 @@
     "freshness_sources": {
       "news": {
         "date": "2026-12-21T03:08:05.184Z",
-        "lag_seconds": 62
+        "lag_seconds": 12567
       },
       "macro": {
         "date": "2026-12-20T07:18:56.202Z",
-        "lag_seconds": 71411
+        "lag_seconds": 83916
       },
       "ratios": {
-        "date": "2026-12-20T05:46:24.687Z",
-        "lag_seconds": 76963
+        "date": "2026-12-21T06:37:10.111Z",
+        "lag_seconds": 22
       }
     }
   }
